@@ -1,0 +1,7 @@
+Yorum,TF-IDF + LR,BERTurk
+"Ürün mükemmel, bayıldım! 😍",positive,positive
+"Berbat bir ürün, hiç tavsiye etmiyorum 👎",negative,negative
+Fena değil ama daha kaliteli olabilirdi.,neutral,neutral
+ÇOOOOK GÜZEL!!! ❤️,positive,positive
+Param boşa gitti 😡,negative,negative
+"Ürün ortalama, beklentimi kısmen karşıladı.",neutral,positive

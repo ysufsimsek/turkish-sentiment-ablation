@@ -1,0 +1,23 @@
+Kontrol,Durum
+dataset_54000.parquet,OK
+dataset_54000.parquet kayıt sayısı,OK
+dataset_ablation.parquet,OK
+dataset_ablation.parquet kayıt sayısı,OK
+TF-IDF + LR — E0_baseline,OK
+BERTurk — E0_baseline,OK
+TF-IDF + LR — E1_no_emoji,OK
+BERTurk — E1_no_emoji,OK
+TF-IDF + LR — E2_no_punctuation,OK
+BERTurk — E2_no_punctuation,OK
+TF-IDF + LR — E3_no_repetition,OK
+BERTurk — E3_no_repetition,OK
+TF-IDF + LR — E4_lowercase,OK
+BERTurk — E4_lowercase,OK
+TF-IDF + LR — E5_full_normalization,OK
+BERTurk — E5_full_normalization,OK
+SQLite veritabanı,OK
+SQLite bütünlüğü,OK
+"bronze_reviews: 54,000 kayıt",OK
+"silver_features: 54,000 kayıt",OK
+"gold_reviews: 54,000 kayıt",OK
+gold_metrics: 24 kayıt,OK
