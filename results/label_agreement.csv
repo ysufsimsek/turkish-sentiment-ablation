@@ -1,0 +1,19 @@
+source,label,has_emoji,total,correct,incorrect,agreement (%)
+TRSAv1,negative,False,30,28,2,93.33
+TRSAv1,negative,True,30,27,3,90.0
+TRSAv1,neutral,False,30,16,14,53.33
+TRSAv1,neutral,True,30,7,23,23.33
+TRSAv1,positive,False,30,27,3,90.0
+TRSAv1,positive,True,30,28,2,93.33
+Trendyol,negative,False,30,24,6,80.0
+Trendyol,negative,True,30,26,4,86.67
+Trendyol,neutral,False,30,17,13,56.67
+Trendyol,neutral,True,30,9,21,30.0
+Trendyol,positive,False,30,30,0,100.0
+Trendyol,positive,True,30,29,1,96.67
+TurkReviews,negative,False,30,29,1,96.67
+TurkReviews,negative,True,30,29,1,96.67
+TurkReviews,neutral,False,30,7,23,23.33
+TurkReviews,neutral,True,30,5,25,16.67
+TurkReviews,positive,False,30,25,5,83.33
+TurkReviews,positive,True,30,29,1,96.67

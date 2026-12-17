@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+data/
+models/
+checkpoints/
+*.sqlite
+*.duckdb
+*.parquet
+*.safetensors
+*.joblib
+*.bin
+*_predictions.csv
+*label_audit*.csv

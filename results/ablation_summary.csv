@@ -1,0 +1,7 @@
+experiment,total,changed,unchanged,changed_ratio (%)
+E0_baseline,54000,0,54000,0.0
+E1_no_emoji,54000,27000,27000,50.0
+E2_no_punctuation,54000,22402,31598,41.49
+E3_no_repetition,54000,1165,52835,2.16
+E4_lowercase,54000,38698,15302,71.66
+E5_full_normalization,54000,48133,5867,89.14

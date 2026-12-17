@@ -1,0 +1,10 @@
+source,label,with_emoji,without_emoji,total
+TRSAv1,negative,2288,42459,44747
+TRSAv1,neutral,2074,40815,42889
+TRSAv1,positive,6355,40447,46802
+Trendyol,negative,247,8078,8325
+Trendyol,neutral,330,10568,10898
+Trendyol,positive,41679,381044,422723
+TurkReviews,negative,14475,724598,739073
+TurkReviews,neutral,7150,335418,342568
+TurkReviews,positive,326887,4514278,4841165

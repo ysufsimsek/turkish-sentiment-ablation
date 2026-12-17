@@ -1,0 +1,3 @@
+model,experiment,split,accuracy,macro_precision,macro_recall,macro_f1,training_time
+BERTurk,E2_no_punctuation,validation,0.7590740740740741,0.7569632499445952,0.759074074074074,0.7578196842462698,91.45185422897339
+BERTurk,E2_no_punctuation,test,0.77,0.767168201422364,0.77,0.7681990518908294,91.45185422897339

@@ -1,0 +1,4 @@
+label,total,avg_emoji,avg_punctuation,avg_exclamation,repetition_ratio,avg_uppercase_ratio,avg_word_count
+negative,18000,0.7191,1.3685,0.0482,0.0161,0.0266,17.4882
+neutral,18000,0.6302,1.2807,0.0144,0.014,0.0218,17.3959
+positive,18000,0.7309,1.0811,0.0106,0.0347,0.029,13.6012
